@@ -1,0 +1,4 @@
+- 1.5 oz [[Earl Grey Blueberry Syrup]]
+- 1/2 oz Lemon SJ
+- 2 oz Vodka
+- Top with soda

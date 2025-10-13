@@ -1,0 +1,6 @@
+- 400 ml ITG pink wine
+- 200 ml cran/pom juice
+- 20 ml vanilla vodka
+- 200 ml chai liquor
+- 40 ml vodka
+- 150 ml cran/raspberry juice
